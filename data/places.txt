@@ -1,0 +1,3 @@
+1|alice|Pho Thin Lo Duc|Cua hang an uong|13 Lo Duc|Rat ngon|OWN
+3|bob|Pho Thin Lo Duc|Cua hang an uong|13 Lo Duc|Rat ngon|SHARED:alice
+4|alice|CGV Vincom|Rap phim|Ba Trieu|Rong rai|OWN

@@ -1,0 +1,4 @@
+1|1|alice|bob|SAVED|Pho Thin Lo Duc|Cua hang an uong|13 Lo Duc|Rat ngon
+2|4|alice|bob|DISMISSED|CGV Vincom|Rap phim|Ba Trieu|Rong rai
+3|1|alice|bob|PENDING|Pho Thin Lo Duc|Cua hang an uong|13 Lo Duc|Rat ngon
+4|1|alice|carol|PENDING|Pho Thin Lo Duc|Cua hang an uong|13 Lo Duc|Rat ngon

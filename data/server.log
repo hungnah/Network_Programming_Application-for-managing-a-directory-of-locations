@@ -1,0 +1,252 @@
+[2026-12-08 04:37:00] [INFO] Server started on port 8080 (users=0, places=0, friends=0, shares=0)
+[2026-12-08 04:37:08] [INFO] 127.0.0.1:36842 user=- cmd=CONNECT result=OK
+[2026-12-08 04:37:16] [INFO] 127.0.0.1:44132 user=- cmd=CONNECT result=OK
+[2026-12-08 04:37:19] [INFO] 127.0.0.1:44146 user=- cmd=CONNECT result=OK
+[2026-12-08 04:40:14] [WARN] 127.0.0.1:36842 user=- cmd=list_places result=ERR 401 Please LOGIN first
+[2026-12-08 04:40:25] [INFO] 127.0.0.1:36842 user=alice cmd=REGISTER result=OK
+[2026-12-08 04:40:45] [WARN] 127.0.0.1:36842 user=- cmd=REGISTER result=ERR 409 Username already exists
+[2026-12-08 04:41:03] [WARN] 127.0.0.1:36842 user=- cmd=register result=ERR 400 Usage: REGISTER <user> <pass>
+[2026-12-08 04:41:28] [INFO] 127.0.0.1:44132 user=bob cmd=REGISTER result=OK
+[2026-12-08 04:41:38] [INFO] 127.0.0.1:44146 user=carol cmd=REGISTER result=OK
+[2026-12-08 04:41:53] [INFO] 127.0.0.1:36842 user=alice cmd=LOGIN result=OK
+[2026-12-08 04:42:10] [WARN] 127.0.0.1:36842 user=alice cmd=LOGIN result=ERR 409 Already logged in on this connection
+[2026-12-08 04:42:34] [WARN] 127.0.0.1:44132 user=- cmd=LOGIN result=ERR 401 Invalid username or password
+[2026-12-08 04:42:50] [INFO] 127.0.0.1:36842 user=alice cmd=WHOAMI result=OK
+[2026-12-08 04:43:06] [WARN] 127.0.0.1:44146 user=- cmd=LOGIN result=ERR 409 Account already logged in elsewhere
+[2026-12-08 04:43:29] [WARN] 127.0.0.1:36842 user=alice cmd=change_pass result=ERR 400 Usage: CHANGE_PASS <old> <new>
+[2026-12-08 04:44:01] [INFO] 127.0.0.1:36842 user=alice cmd=CHANGE_PASS result=OK
+[2026-12-08 04:44:13] [INFO] 127.0.0.1:36842 user=alice cmd=LOGOUT result=OK
+[2026-12-08 04:44:19] [WARN] 127.0.0.1:36842 user=- cmd=LOGIN result=ERR 401 Invalid username or password
+[2026-12-08 04:44:30] [INFO] 127.0.0.1:36842 user=alice cmd=LOGIN result=OK
+[2026-12-08 04:44:42] [INFO] 127.0.0.1:44132 user=bob cmd=LOGIN result=OK
+[2026-12-08 04:44:50] [INFO] 127.0.0.1:44146 user=carol cmd=LOGIN result=OK
+[2026-12-08 04:45:06] [INFO] 127.0.0.1:36842 user=alice cmd=CATEGORIES result=OK
+[2026-12-08 04:45:42] [INFO] 127.0.0.1:36842 user=alice cmd=ADD_PLACE result=OK
+[2026-12-08 04:46:20] [INFO] 127.0.0.1:36842 user=alice cmd=ADD_PLACE result=OK
+[2026-12-08 04:46:46] [WARN] 127.0.0.1:36842 user=alice cmd=add_place result=ERR 400 Usage: ADD_PLACE <name>|<category>|<address>|<note>
+[2026-12-08 04:47:43] [INFO] 127.0.0.1:36842 user=alice cmd=LIST_PLACES result=OK
+[2026-12-08 04:47:59] [INFO] 127.0.0.1:36842 user=alice cmd=LIST_PLACES result=OK
+[2026-12-08 04:48:26] [INFO] 127.0.0.1:36842 user=alice cmd=LIST_PLACES result=OK
+[2026-12-08 04:48:37] [INFO] 127.0.0.1:36842 user=alice cmd=LIST_PLACES result=OK
+[2026-12-08 04:49:23] [INFO] 127.0.0.1:36842 user=alice cmd=EDIT_PLACE result=OK
+[2026-12-08 04:49:37] [INFO] 127.0.0.1:36842 user=alice cmd=DELETE_PLACE result=OK
+[2026-12-08 04:49:43] [INFO] 127.0.0.1:44132 user=bob cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 04:49:46] [WARN] 127.0.0.1:36842 user=alice cmd=DELETE_PLACE result=ERR 404 Place not found
+[2026-12-08 04:49:51] [INFO] 127.0.0.1:44146 user=carol cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 04:50:32] [INFO] 127.0.0.1:46836 user=- cmd=CONNECT result=OK
+[2026-12-08 04:50:43] [INFO] 127.0.0.1:46836 user=bob cmd=LOGIN result=OK
+[2026-12-08 04:50:51] [WARN] 127.0.0.1:46836 user=bob cmd=DELETE_PLACE result=ERR 403 You can only delete your own places
+[2026-12-08 04:51:07] [INFO] 127.0.0.1:36842 user=alice cmd=FRIEND_ADD result=OK
+[2026-12-08 04:51:19] [WARN] 127.0.0.1:36842 user=alice cmd=FRIEND_ADD result=ERR 409 Friend request already sent to 'bob'
+[2026-12-08 04:51:28] [WARN] 127.0.0.1:36842 user=alice cmd=FRIEND_ADD result=ERR 400 Cannot send friend request to yourself
+[2026-12-08 04:51:38] [WARN] 127.0.0.1:36842 user=alice cmd=FRIEND_ADD result=ERR 404 User 'khongco' does not exist
+[2026-12-08 04:51:47] [INFO] 127.0.0.1:36842 user=alice cmd=FRIEND_REQUESTS result=OK
+[2026-12-08 04:52:00] [INFO] 127.0.0.1:46836 user=bob cmd=FRIEND_REQUESTS result=OK
+[2026-12-08 04:52:10] [INFO] 127.0.0.1:46836 user=bob cmd=FRIEND_ACCEPT result=OK
+[2026-12-08 04:52:19] [INFO] 127.0.0.1:46836 user=bob cmd=FRIEND_LIST result=OK
+[2026-12-08 04:52:28] [INFO] 127.0.0.1:35716 user=- cmd=CONNECT result=OK
+[2026-12-08 04:52:35] [INFO] 127.0.0.1:35716 user=carol cmd=LOGIN result=OK
+[2026-12-08 04:52:43] [INFO] 127.0.0.1:35716 user=carol cmd=FRIEND_ADD result=OK
+[2026-12-08 04:52:55] [INFO] 127.0.0.1:36842 user=alice cmd=FRIEND_REJECT result=OK
+[2026-12-08 04:53:05] [INFO] 127.0.0.1:36842 user=alice cmd=FRIEND_LIST result=OK
+[2026-12-08 04:53:24] [INFO] 127.0.0.1:35716 user=carol cmd=FRIEND_LIST result=OK
+[2026-12-08 04:53:37] [INFO] 127.0.0.1:46836 user=bob cmd=FRIEND_REMOVE result=OK
+[2026-12-08 04:53:47] [INFO] 127.0.0.1:46836 user=bob cmd=FRIEND_LIST result=OK
+[2026-12-08 04:53:54] [INFO] 127.0.0.1:36842 user=alice cmd=FRIEND_LIST result=OK
+[2026-12-08 08:46:47] [INFO] 127.0.0.1:35716 user=carol cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 08:46:47] [INFO] 127.0.0.1:46836 user=bob cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 08:46:47] [INFO] 127.0.0.1:36842 user=alice cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 08:47:51] [INFO] 127.0.0.1:39114 user=- cmd=CONNECT result=OK
+[2026-12-08 08:47:56] [INFO] 127.0.0.1:60586 user=- cmd=CONNECT result=OK
+[2026-12-08 08:48:00] [INFO] 127.0.0.1:60592 user=- cmd=CONNECT result=OK
+[2026-12-08 08:48:26] [WARN] 127.0.0.1:39114 user=- cmd=friend_list result=ERR 401 Please LOGIN first
+[2026-12-08 08:48:34] [INFO] 127.0.0.1:39114 user=alice cmd=LOGIN result=OK
+[2026-12-08 08:48:41] [INFO] 127.0.0.1:39114 user=alice cmd=FRIEND_LIST result=OK
+[2026-12-08 08:49:07] [INFO] 127.0.0.1:39114 user=alice cmd=FRIEND_ADD result=OK
+[2026-12-08 08:49:17] [INFO] 127.0.0.1:60586 user=bob cmd=LOGIN result=OK
+[2026-12-08 08:49:23] [WARN] 127.0.0.1:60586 user=bob cmd=friend_request result=ERR 400 Unknown command: friend_request
+[2026-12-08 08:49:32] [INFO] 127.0.0.1:60586 user=bob cmd=FRIEND_REQUESTS result=OK
+[2026-12-08 08:49:43] [INFO] 127.0.0.1:60586 user=bob cmd=FRIEND_ACCEPT result=OK
+[2026-12-08 08:49:55] [INFO] 127.0.0.1:60592 user=carol cmd=LOGIN result=OK
+[2026-12-08 08:50:33] [INFO] 127.0.0.1:60586 user=bob cmd=LOGOUT result=OK
+[2026-12-08 08:50:40] [INFO] 127.0.0.1:39114 user=alice cmd=SHARE result=OK
+[2026-12-08 08:50:54] [INFO] 127.0.0.1:60586 user=bob cmd=LOGIN result=OK
+[2026-12-08 08:51:07] [WARN] 127.0.0.1:60586 user=bob cmd=shred_inbox result=ERR 400 Unknown command: shred_inbox
+[2026-12-08 08:51:14] [INFO] 127.0.0.1:60586 user=bob cmd=SHARED_INBOX result=OK
+[2026-12-08 08:51:23] [WARN] 127.0.0.1:60586 user=bob cmd=shared_save result=ERR 400 Unknown command: shared_save
+[2026-12-08 08:51:32] [WARN] 127.0.0.1:60586 user=bob cmd=share_save result=ERR 400 Usage: SHARE_SAVE <share_id>
+[2026-12-08 08:51:45] [INFO] 127.0.0.1:60586 user=bob cmd=SHARE_SAVE result=OK
+[2026-12-08 08:51:57] [INFO] 127.0.0.1:60586 user=bob cmd=LIST_PLACES result=OK
+[2026-12-08 08:52:18] [INFO] 127.0.0.1:60586 user=bob cmd=SHARED_INBOX result=OK
+[2026-12-08 08:52:25] [INFO] 127.0.0.1:60586 user=bob cmd=LOGOUT result=OK
+[2026-12-08 08:52:29] [INFO] 127.0.0.1:60586 user=bob cmd=LOGIN result=OK
+[2026-12-08 08:52:49] [WARN] 127.0.0.1:39114 user=alice cmd=SHARE result=ERR 404 Place id 2 not found
+[2026-12-08 08:53:43] [INFO] 127.0.0.1:39114 user=alice cmd=ADD_PLACE result=OK
+[2026-12-08 08:53:54] [INFO] 127.0.0.1:39114 user=alice cmd=LIST_PLACES result=OK
+[2026-12-08 08:54:21] [INFO] 127.0.0.1:39114 user=alice cmd=SHARE result=OK
+[2026-12-08 08:54:37] [INFO] 127.0.0.1:60586 user=bob cmd=SHARE_DISMISS result=OK
+[2026-12-08 08:54:56] [WARN] 127.0.0.1:39114 user=alice cmd=SHARE result=ERR 403 'carol' is not in your friend list
+[2026-12-08 08:54:56] [INFO] 127.0.0.1:60592 user=carol cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 08:55:21] [INFO] 127.0.0.1:39114 user=alice cmd=FRIEND_ADD result=OK
+[2026-12-08 08:55:26] [INFO] 127.0.0.1:46830 user=- cmd=CONNECT result=OK
+[2026-12-08 08:55:30] [INFO] 127.0.0.1:46830 user=carol cmd=LOGIN result=OK
+[2026-12-08 08:55:46] [INFO] 127.0.0.1:46830 user=carol cmd=FRIEND_REQUESTS result=OK
+[2026-12-08 08:56:04] [INFO] 127.0.0.1:46830 user=carol cmd=FRIEND_ACCEPT result=OK
+[2026-12-08 08:56:19] [WARN] 127.0.0.1:39114 user=alice cmd=share result=ERR 400 Usage: SHARE <place_id> <user1>[,<user2>...]
+[2026-12-08 08:56:35] [INFO] 127.0.0.1:39114 user=alice cmd=SHARE result=OK
+[2026-12-08 08:59:38] [INFO] 127.0.0.1:60586 user=bob cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 09:01:05] [INFO] 127.0.0.1:46830 user=carol cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 09:01:36] [INFO] 127.0.0.1:39114 user=alice cmd=DISCONNECT result=Idle timeout (300s)
+[2026-12-08 09:03:23] [INFO] 127.0.0.1:51720 user=- cmd=CONNECT result=OK
+[2026-12-08 09:03:25] [INFO] 127.0.0.1:51720 user=dave123 cmd=REGISTER result=OK
+[2026-12-08 09:03:26] [INFO] 127.0.0.1:51720 user=- cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:03:41] [INFO] 127.0.0.1:40514 user=- cmd=CONNECT result=OK
+[2026-12-08 09:03:41] [INFO] 127.0.0.1:40514 user=e001 cmd=REGISTER result=OK
+[2026-12-08 09:03:41] [INFO] 127.0.0.1:40514 user=e002 cmd=REGISTER result=OK
+[2026-12-08 09:03:41] [INFO] 127.0.0.1:40514 user=- cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:03:56] [INFO] 127.0.0.1:55730 user=- cmd=CONNECT result=OK
+[2026-12-08 09:03:56] [INFO] 127.0.0.1:55730 user=- cmd=DISCONNECT result=Closed after error
+[2026-12-08 09:04:07] [INFO] 127.0.0.1:36996 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:35] [INFO] 127.0.0.1:36996 user=- cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:04:37] [INFO] 127.0.0.1:56486 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:37] [WARN] 127.0.0.1:56486 user=- cmd=@@@@ result=ERR 400 Unknown command: @@@@
+[2026-12-08 09:04:37] [INFO] 127.0.0.1:56486 user=- cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50134 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50124 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50140 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50156 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50164 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50170 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50176 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50192 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50192 user=usr8 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50192 user=usr8 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50176 user=usr7 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50176 user=usr7 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50170 user=usr6 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50170 user=usr6 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50164 user=usr5 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50164 user=usr5 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50156 user=usr4 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50156 user=usr4 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50140 user=usr3 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50140 user=usr3 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50124 user=usr1 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50124 user=usr1 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50134 user=usr2 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50134 user=usr2 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50202 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50216 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50228 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50236 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50252 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50262 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50274 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50276 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50292 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50304 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50316 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50328 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50340 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50342 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50350 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50366 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50376 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50392 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50408 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50430 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50436 user=- cmd=CONNECT result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50436 user=usr30 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50436 user=usr30 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50430 user=usr29 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50430 user=usr29 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50424 user=usr28 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50424 user=usr28 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50408 user=usr27 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50408 user=usr27 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50392 user=usr26 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50392 user=usr26 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50376 user=usr25 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50376 user=usr25 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50366 user=usr24 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50366 user=usr24 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50350 user=usr23 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50350 user=usr23 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50342 user=usr22 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50342 user=usr22 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50340 user=usr21 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50340 user=usr21 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50328 user=usr20 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50328 user=usr20 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50316 user=usr19 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50316 user=usr19 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50304 user=usr18 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50304 user=usr18 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50292 user=usr17 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50292 user=usr17 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50276 user=usr16 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50276 user=usr16 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50274 user=usr15 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50274 user=usr15 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50262 user=usr14 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50262 user=usr14 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50252 user=usr13 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50252 user=usr13 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50236 user=usr12 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50236 user=usr12 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50228 user=usr11 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50228 user=usr11 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50216 user=usr10 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50216 user=usr10 cmd=LOGIN result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50202 user=usr9 cmd=REGISTER result=OK
+[2026-12-08 09:04:58] [INFO] 127.0.0.1:50202 user=usr9 cmd=LOGIN result=OK
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50140 user=usr3 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50124 user=usr1 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50156 user=usr4 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50134 user=usr2 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50170 user=usr6 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50164 user=usr5 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50176 user=usr7 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50192 user=usr8 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50202 user=usr9 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50216 user=usr10 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50228 user=usr11 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50236 user=usr12 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50262 user=usr14 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50252 user=usr13 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50274 user=usr15 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50276 user=usr16 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50292 user=usr17 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50304 user=usr18 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50316 user=usr19 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50328 user=usr20 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50340 user=usr21 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50342 user=usr22 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50350 user=usr23 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50366 user=usr24 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50376 user=usr25 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50392 user=usr26 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50408 user=usr27 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50424 user=usr28 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50430 user=usr29 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:06] [INFO] 127.0.0.1:50436 user=usr30 cmd=DISCONNECT result=Client closed connection
+[2026-12-08 09:05:27] [INFO] 127.0.0.1:56076 user=- cmd=CONNECT result=OK
+[2026-12-08 09:05:34] [INFO] 127.0.0.1:56076 user=alice cmd=LOGIN result=OK
+[2026-12-08 09:05:37] [INFO] 127.0.0.1:56076 user=alice cmd=WHOAMI result=OK
+[2026-12-08 09:05:39] [INFO] 127.0.0.1:56076 user=alice cmd=WHOAMI result=OK
+[2026-12-08 09:05:45] [INFO] 127.0.0.1:56076 user=alice cmd=WHOAMI result=OK
+[2026-12-08 09:09:11] [INFO] Server shutting down, persisting all data...
+[2026-12-08 09:09:30] [INFO] Server started on port 8080 (users=36, places=3, friends=2, shares=4)
+[2026-12-08 09:09:37] [INFO] 127.0.0.1:59182 user=- cmd=CONNECT result=OK
+[2026-12-08 09:09:45] [INFO] 127.0.0.1:59182 user=alice cmd=LOGIN result=OK
+[2026-12-08 09:09:52] [INFO] 127.0.0.1:59182 user=alice cmd=LIST_PLACES result=OK
+[2026-12-08 09:10:00] [INFO] 127.0.0.1:59182 user=alice cmd=FRIEND_LIST result=OK
+[2026-12-08 09:12:59] [INFO] Server shutting down, persisting all data...
+[2026-12-08 09:14:15] [INFO] Server started on port 8080 (users=36, places=3, friends=2, shares=4)
+[2026-12-08 09:15:04] [INFO] Server shutting down, persisting all data...
+[2026-12-08 09:15:12] [INFO] Server started on port 8080 (users=36, places=3, friends=2, shares=4)
+[2026-12-08 09:15:21] [INFO] 127.0.0.1:45618 user=- cmd=CONNECT result=OK
+[2026-12-08 09:15:25] [WARN] 127.0.0.1:45618 user=- cmd=LOGIN result=ERR 401 Invalid username or password
+[2026-12-08 09:15:29] [INFO] 127.0.0.1:45618 user=alice cmd=LOGIN result=OK
+[2026-12-08 09:15:34] [INFO] 127.0.0.1:45618 user=alice cmd=FRIEND_LIST result=OK
+[2026-12-08 09:16:47] [INFO] Server shutting down, persisting all data...
